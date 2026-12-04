@@ -50,6 +50,14 @@ or the equivalent user skills path for your Claude setup, and start a new sessio
 - `templates/job_tracker.csv` a starter application tracker with the skill's columns
 - `LICENSE` MIT
 
+## Bonus skill included
+
+`skills/interview-prep/SKILL.md` is a second, complete Claude Skill in this repo:
+**Interview Prep**. It builds a preparation plan from a job description and your
+resume, drills DSA by pattern, runs system design practice, shapes behavioral
+answers from your real experience, and runs mock interviews with scored feedback.
+Install it the same way, in its own folder.
+
 ## Privacy
 
 Your data stays in your session and your own files. The optional Gmail check reads only
