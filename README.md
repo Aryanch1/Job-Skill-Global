@@ -61,15 +61,38 @@ or the equivalent user skills path for your Claude setup, and start a new sessio
 
 - `SKILL.md` the skill itself
 - `templates/job_tracker.csv` a starter application tracker with the skill's columns
+- `examples/` a complete worked example: one posting, its fit score with gaps, the
+  before and after resume bullet, and the package it produces
+- `docs/country-guide.md` platforms, resume format, salary format, and work rights
+  per country, in one table
+- `docs/faq.md` install help, troubleshooting, and honest answers about what the
+  skill does and does not do
 - `LICENSE` MIT
 
-## Bonus skill included
+## Download
 
-`skills/interview-prep/SKILL.md` is a second, complete Claude Skill in this repo:
-**Interview Prep**. It builds a preparation plan from a job description and your
-resume, drills DSA by pattern, runs system design practice, shapes behavioral
-answers from your real experience, and runs mock interviews with scored feedback.
-Install it the same way, in its own folder.
+This repo is public. Anyone can read it and download it free: use the green Code
+button and choose Download ZIP, clone it, or take the zip attached to the latest
+release. No permission needed.
+
+## Bonus skills included
+
+Four more complete Claude Skills live under `skills/`. Install any of them the
+same way, each in its own folder:
+
+- **Interview Prep** (`skills/interview-prep/`): a preparation plan from a job
+  description and your resume, DSA drilling by pattern, system design practice,
+  behavioral answers from your real experience, and mock interviews with scored
+  feedback.
+- **LinkedIn Profile Optimizer** (`skills/linkedin-profile-optimizer/`): audits a
+  profile section by section, scores it, and rewrites the headline, About,
+  experience, and skills from real experience only.
+- **Salary Negotiation** (`skills/salary-negotiation/`): breaks an offer into its
+  real parts, compares offers side by side, and drafts honest counter offers and
+  call scripts. No invented competing offers, ever.
+- **Referral Outreach** (`skills/referral-outreach/`): finds the right people to
+  ask at a target company and drafts short, specific referral requests that are
+  easy to say yes to.
 
 ## Privacy
 
