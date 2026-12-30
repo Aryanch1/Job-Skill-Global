@@ -104,3 +104,5 @@ you submit.
 ## License
 
 MIT. Copyright (c) 2026 Aryanmouli Cherupalli. Use and adapt freely.
+
+A Claude skill by Aryanmouli Cherupalli.
